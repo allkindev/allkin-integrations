@@ -1,13 +1,8 @@
 # Allkin Integrations
 
-Ready-made integrations for [Allkin](https://allk.in).
+**This repository has moved.** The ready-made integrations for [Allkin](https://allk.in) now live in the
+**[Allkin Hub](https://github.com/allkindev/allkin-hub)**, together with everything else Allkin
+offers: agents, integrations, competences and services.
 
-An integration adds something to Allkin: a notepad, a terminal, a search engine of your own, a
-bridge to Telegram or to Home Assistant, and more.
-
-## Using one
-
-In Allkin, open the **Integrations** page and press **Add**. Pick an integration, read what it
-does and what it asks for, then install it.
-
-An integration gets only the rights you grant it, from its page.
+This copy is kept, read-only, for the installations of Allkin that have not been updated yet.
+Nothing is published here any more.
